@@ -35,4 +35,4 @@ Each coursework folder follows a standardized three-part layout:
 ## Tools & Simulation Environment
 - **HDL:** Verilog, SystemVerilog
 - **Simulation:** Digital CAD tools, Matlab, Python
-- **Verification:** Digital CAD tools
+- **Synthesis & Verification:** Digital CAD tools
